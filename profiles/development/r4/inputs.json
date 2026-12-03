@@ -1,0 +1,158 @@
+{
+  "status": "reviewed source, development consumer candidate; unpublished pending architect gate",
+  "builder": {
+    "repository": "https://github.com/joelbaby/esp32-firmware-builder",
+    "revision": "59f2596da3242b531596891c0ee3ebcdbad74ec6",
+    "ref": "codex/r4-native-c3-composition",
+    "working_package_sha256": "813246e595eed0157d910939933523d434441a23dea937be8420af10010aa102",
+    "publication": "LOCAL ONLY; dependency-first draft delivery pending"
+  },
+  "profiles": {
+    "native-c3-faces-sounds": {
+      "profile_sha256": "b69470bb73f7d378a17327042b036f31943b91c0ee7b85d6deba421f1cdf2c94",
+      "lock_sha256": "0ec8b2492b4c792346ce8a8948994bda0d183da641191d19679abddc3ca6492e",
+      "sources": {
+        "board_support": {
+          "revision": "902bb9718350034188fea21c7b09e73d6e4014ed",
+          "url": "https://github.com/joelbaby/esp32-board-support.git"
+        },
+        "faces": {
+          "revision": "ff01f771f3706f8cb92fb017e1532e8ffc9e5f1e",
+          "url": "https://github.com/joelbaby/esp32-oled-animated-faces.git"
+        },
+        "sounds": {
+          "revision": "fac71610e965fe61f18902cbf5c5100c355a79b6",
+          "url": "https://github.com/joelbaby/esp32-local-sounds.git"
+        },
+        "xiaozhi": {
+          "revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+          "url": "https://github.com/78/xiaozhi-esp32.git"
+        }
+      },
+      "sdk": {
+        "compiler": "riscv32-esp-elf-gcc",
+        "compiler_release": "esp-15.2.0_20251204",
+        "compiler_version": "15.2.0",
+        "revision": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+        "target": "esp32c3"
+      },
+      "component_lock_sha256": "0b9fdcb321e73bd138063c93e915879ebd34f94005d3b40fb03a820758906ed6",
+      "partition_sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc",
+      "build_options": [
+        "pocket-c3",
+        "--name",
+        "pocket-c3-4mb",
+        "--language",
+        "en-US",
+        "--wake-word",
+        "hiesp"
+      ]
+    },
+    "native-c3-faces": {
+      "profile_sha256": "d4fbf7711200901aaeb6c3acd2e1d1d4cf609602a280fa1e4ce6399ad17e55c3",
+      "lock_sha256": "71dbaef22ab5cebd8326a07ef0fc14d4e973d0fa84f03af9a2b067fffc472dc1",
+      "sources": {
+        "board_support": {
+          "revision": "902bb9718350034188fea21c7b09e73d6e4014ed",
+          "url": "https://github.com/joelbaby/esp32-board-support.git"
+        },
+        "faces": {
+          "revision": "ff01f771f3706f8cb92fb017e1532e8ffc9e5f1e",
+          "url": "https://github.com/joelbaby/esp32-oled-animated-faces.git"
+        },
+        "xiaozhi": {
+          "revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+          "url": "https://github.com/78/xiaozhi-esp32.git"
+        }
+      },
+      "sdk": {
+        "compiler": "riscv32-esp-elf-gcc",
+        "compiler_release": "esp-15.2.0_20251204",
+        "compiler_version": "15.2.0",
+        "revision": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+        "target": "esp32c3"
+      },
+      "component_lock_sha256": "0b9fdcb321e73bd138063c93e915879ebd34f94005d3b40fb03a820758906ed6",
+      "partition_sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc",
+      "build_options": [
+        "pocket-c3",
+        "--name",
+        "pocket-c3-4mb",
+        "--language",
+        "en-US",
+        "--wake-word",
+        "hiesp"
+      ]
+    },
+    "native-c3-sounds": {
+      "profile_sha256": "d2e70212835b5486e87a7899a78ad7e765306adad81a1d43ee7d98761f0c33a6",
+      "lock_sha256": "0e401999dc7d45c7cb83053fff89f606bfdc1f8e265c0fb41ff715f802ef22c1",
+      "sources": {
+        "board_support": {
+          "revision": "902bb9718350034188fea21c7b09e73d6e4014ed",
+          "url": "https://github.com/joelbaby/esp32-board-support.git"
+        },
+        "sounds": {
+          "revision": "fac71610e965fe61f18902cbf5c5100c355a79b6",
+          "url": "https://github.com/joelbaby/esp32-local-sounds.git"
+        },
+        "xiaozhi": {
+          "revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+          "url": "https://github.com/78/xiaozhi-esp32.git"
+        }
+      },
+      "sdk": {
+        "compiler": "riscv32-esp-elf-gcc",
+        "compiler_release": "esp-15.2.0_20251204",
+        "compiler_version": "15.2.0",
+        "revision": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+        "target": "esp32c3"
+      },
+      "component_lock_sha256": "e76cbb41be47761fc7db48c302978c044e55b3d29bebba1563ee9c8fe2ad249d",
+      "partition_sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc",
+      "build_options": [
+        "pocket-c3",
+        "--name",
+        "pocket-c3-4mb",
+        "--language",
+        "en-US",
+        "--wake-word",
+        "hiesp"
+      ]
+    },
+    "native-c3": {
+      "profile_sha256": "9d469f4cc9e287285597ed5ed53a5fe2edb051688d0589e7ef77a1c77ca535c3",
+      "lock_sha256": "378f85bb502f77179addc02ff7af038fa33e4f23704f2d36532c42fc4c06d788",
+      "sources": {
+        "board_support": {
+          "revision": "902bb9718350034188fea21c7b09e73d6e4014ed",
+          "url": "https://github.com/joelbaby/esp32-board-support.git"
+        },
+        "xiaozhi": {
+          "revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+          "url": "https://github.com/78/xiaozhi-esp32.git"
+        }
+      },
+      "sdk": {
+        "compiler": "riscv32-esp-elf-gcc",
+        "compiler_release": "esp-15.2.0_20251204",
+        "compiler_version": "15.2.0",
+        "revision": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+        "target": "esp32c3"
+      },
+      "component_lock_sha256": "e76cbb41be47761fc7db48c302978c044e55b3d29bebba1563ee9c8fe2ad249d",
+      "partition_sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc",
+      "build_options": [
+        "pocket-c3",
+        "--name",
+        "pocket-c3-4mb",
+        "--language",
+        "en-US",
+        "--wake-word",
+        "hiesp"
+      ]
+    }
+  },
+  "qualification": "six new C3 software builds and exact R3 none/F reuse; final candidate input-equivalence supplement is required; no physical or maintained/runtime promotion",
+  "distribution": "public source-only maintenance draft; full-Sounds distribution held"
+}

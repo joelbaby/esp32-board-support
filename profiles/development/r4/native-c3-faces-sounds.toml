@@ -1,0 +1,27 @@
+schema_version = 1
+name = "native-c3-faces-sounds"
+base = "xiaozhi-2.6.0"
+board = "pocket-c3"
+backend = "xiaozhi"
+conversation_mode = "native"
+activation = "hiesp"
+language = "en-US"
+addons = ["animated-faces", "local-sounds"]
+[hardware]
+component_lock = "native-c3-faces-sounds.components.lock"
+descriptor = "board.json"
+descriptor_sha256 = "3effad82bcea3041106e0ec06f9065895f5d740a0d05b050850ece64d65f322e"
+descriptor_path = "boards/pocket-c3/board.json"
+[hardware.source]
+url = "https://github.com/joelbaby/esp32-board-support.git"
+revision = "902bb9718350034188fea21c7b09e73d6e4014ed"
+[configuration]
+integrations = ["update-policy"]
+sdkconfig = ["CONFIG_ESP_WIFI_STATIC_RX_BUFFER_NUM=4", "CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=8", "CONFIG_ESP_WIFI_RX_BA_WIN=4", "CONFIG_XIAOZHI_DISABLE_AUTOMATIC_FIRMWARE_UPDATE=y"]
+[development.public_sources]
+[development.public_sources.faces]
+url = "https://github.com/joelbaby/esp32-oled-animated-faces.git"
+revision = "ff01f771f3706f8cb92fb017e1532e8ffc9e5f1e"
+[development.public_sources.sounds]
+url = "https://github.com/joelbaby/esp32-local-sounds.git"
+revision = "fac71610e965fe61f18902cbf5c5100c355a79b6"

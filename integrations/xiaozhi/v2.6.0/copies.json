@@ -1,0 +1,10 @@
+{
+  "board": {
+    "boards/pocket-c3/config.h": "main/boards/pocket-c3/config.h",
+    "boards/pocket-c3/config.json": "main/boards/pocket-c3/config.json",
+    "boards/pocket-c3/pocket_c3.cc": "main/boards/pocket-c3/pocket_c3.cc",
+    "LICENSES/XiaoZhi-MIT.txt": "main/boards/pocket-c3/LICENSES/XiaoZhi-MIT.txt",
+    "LICENSES/Sounds-Implementation-MIT.txt": "main/boards/pocket-c3/LICENSES/Sounds-Implementation-MIT.txt"
+  },
+  "update-policy": {}
+}

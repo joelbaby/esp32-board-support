@@ -1,0 +1,14 @@
+schema_version = 1
+name = "native-s3-faces"
+base = "xiaozhi-2.6.0"
+board = "bread-compact-wifi-128x64"
+backend = "xiaozhi"
+conversation_mode = "native"
+activation = "hiesp"
+language = "en-US"
+addons = ["animated-faces"]
+
+[development.public_sources]
+[development.public_sources.faces]
+url = "https://github.com/joelbaby/esp32-oled-animated-faces.git"
+revision = "ff01f771f3706f8cb92fb017e1532e8ffc9e5f1e"

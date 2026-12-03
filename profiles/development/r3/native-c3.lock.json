@@ -1,0 +1,159 @@
+{
+  "board": {
+    "base_revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+    "build_options": [
+      "pocket-c3",
+      "--name",
+      "pocket-c3-4mb",
+      "--language",
+      "en-US",
+      "--wake-word",
+      "hiesp"
+    ],
+    "capabilities": [
+      "duplex-i2s",
+      "ssd1306-128x64",
+      "boot-recovery",
+      "native"
+    ],
+    "compiler": "riscv32-esp-elf-gcc",
+    "fixed_pins": [
+      "BOOT_BUTTON_GPIO"
+    ],
+    "flash_bytes": 4194304,
+    "id": "pocket-c3",
+    "override_gpio_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      20,
+      21
+    ],
+    "partition": {
+      "app_bytes": 3080192,
+      "assets_bytes": 1048576,
+      "path": "partitions/v2/4m.csv",
+      "sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc"
+    },
+    "pins": {
+      "AUDIO_I2S_GPIO_BCLK": 2,
+      "AUDIO_I2S_GPIO_DIN": 8,
+      "AUDIO_I2S_GPIO_DOUT": 3,
+      "AUDIO_I2S_GPIO_WS": 1,
+      "BOOT_BUTTON_GPIO": 9,
+      "DISPLAY_SCL_PIN": 10,
+      "DISPLAY_SDA_PIN": 20
+    },
+    "psram_bytes": 0,
+    "required_config": [
+      "CONFIG_IDF_TARGET=\"esp32c3\"",
+      "CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y",
+      "CONFIG_PARTITION_TABLE_OFFSET=0x8000",
+      "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/4m.csv\"",
+      "CONFIG_BOARD_TYPE_POCKET_C3=y",
+      "CONFIG_LANGUAGE_EN_US=y"
+    ],
+    "schema_version": 1,
+    "target": "esp32c3"
+  },
+  "build_options": [
+    "pocket-c3",
+    "--name",
+    "pocket-c3-4mb",
+    "--language",
+    "en-US",
+    "--wake-word",
+    "hiesp"
+  ],
+  "builder_sha256": "eeab44eeaea1fccfa28d097692ee27c8275b815fc78c8c14c8a24910965d3533",
+  "catalog_sha256": "9d45c2fad681185a5ed128e3d40556157d066bc980703090cd9f4dc5f23f9ff8",
+  "component_lock_sha256": "e76cbb41be47761fc7db48c302978c044e55b3d29bebba1563ee9c8fe2ad249d",
+  "configuration": {
+    "integrations": [
+      "update-policy"
+    ],
+    "sdkconfig": [
+      "CONFIG_ESP_WIFI_STATIC_RX_BUFFER_NUM=4",
+      "CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=8",
+      "CONFIG_ESP_WIFI_RX_BA_WIN=4",
+      "CONFIG_XIAOZHI_DISABLE_AUTOMATIC_FIRMWARE_UPDATE=y"
+    ]
+  },
+  "development_inputs": {
+    "public_sources": {}
+  },
+  "distribution": "public",
+  "hardware": {
+    "component_lock": "native-c3.components.lock",
+    "descriptor": "board.json",
+    "descriptor_path": "boards/pocket-c3/board.json",
+    "descriptor_sha256": "3effad82bcea3041106e0ec06f9065895f5d740a0d05b050850ece64d65f322e",
+    "source": {
+      "revision": "ef48675905cecd0264e68b89d767b406b897b073",
+      "url": "https://github.com/joelbaby/esp32-board-support.git"
+    }
+  },
+  "install_order": [
+    "xiaozhi",
+    "board_support"
+  ],
+  "installers": [
+    {
+      "options": [
+        "--part",
+        "board",
+        "--pins",
+        "{}"
+      ],
+      "path": "tools/install_xiaozhi.py",
+      "source": "board_support"
+    },
+    {
+      "options": [
+        "--part",
+        "update-policy"
+      ],
+      "path": "tools/install_xiaozhi.py",
+      "source": "board_support"
+    }
+  ],
+  "modules": {},
+  "partition_sha256": "10a08b88afb15c74c2aa0d7796365343c712960c9969dc42b9d480eed24b5adc",
+  "profile": {
+    "activation": "hiesp",
+    "addons": [],
+    "backend": "xiaozhi",
+    "base": "xiaozhi-2.6.0",
+    "board": "pocket-c3",
+    "conversation_mode": "native",
+    "language": "en-US",
+    "name": "native-c3",
+    "schema_version": 1
+  },
+  "recipe": "native-s3-v1",
+  "schema_version": 1,
+  "sdk": {
+    "compiler": "riscv32-esp-elf-gcc",
+    "compiler_release": "esp-15.2.0_20251204",
+    "compiler_version": "15.2.0",
+    "revision": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+    "target": "esp32c3"
+  },
+  "sources": {
+    "board_support": {
+      "revision": "ef48675905cecd0264e68b89d767b406b897b073",
+      "url": "https://github.com/joelbaby/esp32-board-support.git"
+    },
+    "xiaozhi": {
+      "revision": "4de00aed740595a8713b01f8332b9b2cf30685bc",
+      "url": "https://github.com/78/xiaozhi-esp32.git"
+    }
+  }
+}

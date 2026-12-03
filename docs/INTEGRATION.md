@@ -64,3 +64,24 @@ Development consumer pins and their build receipts are published only after revi
 Remove in reverse order: update-policy, Faces (its --canonical-board --remove),
 then board (--part board --remove). Removal validates exact installed bytes and
 refuses overlap/user modifications. Preserve original installation receipts.
+
+## Independent native add-ons
+
+The canonical native C3 supports all Faces/Sounds/Willow subsets. Board wiring
+and partition configuration are identical for all of them. Install this board,
+then selected Faces through its `--canonical-board` option, then selected Shared
+Playback/Sounds through their `--target esp32c3` entry point, then an optional
+private producer through its owner. Select the separate `update-policy` integration
+last. Every overlap must match a recorded before/after transition; installation
+order is documented composition, not a requirement to select an omitted feature.
+
+The update-policy patch accepts the recorded canonical registration states even
+when another owner appends a Kconfig menu. Full-file before/after hashes remain
+mandatory. Remove in reverse order; removing a prerequisite while a dependent
+layer remains installed is refused. Public none/F/S/FS consumers neither acquire
+nor inspect a private owner. Private integration declarations belong to that owner.
+
+The playback profile exception is explicit: 20 compressed packets and two waiting
+PCM frames, or one frame with the compatible private compressed producer and
+720-byte conversion scratch. Hardware, Wi-Fi RX 4/8/4, activation, partitions,
+NoDisplay handling and independent five-second provisioning remain invariant.

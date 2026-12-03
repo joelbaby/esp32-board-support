@@ -126,7 +126,9 @@ def transact(root, part, remove, overrides, target):
                 if digest(data) not in allowed:
                     raise ValueError('Incompatible/modified source: '+name)
                 path = stage/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
-            git(stage,'apply','--whitespace=nowarn',str(DATA/f'{part}.patch'))
+            # A later owner may append a Kconfig menu after the original EOF.
+            # Exact before/after inventories still bind the entire patched files.
+            git(stage,'apply','--unidiff-zero','--whitespace=nowarn',str(DATA/f'{part}.patch'))
             changes = {}
             for name, allowed in records.items():
                 data = (stage/name).read_bytes()

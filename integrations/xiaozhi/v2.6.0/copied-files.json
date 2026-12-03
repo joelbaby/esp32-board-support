@@ -1,0 +1,7 @@
+{
+  "boards/pocket-c3/config.h": "49a13093c4343966937c9566ef820cbe279b531cfdafee23d4c024f8f9bb05c5",
+  "boards/pocket-c3/config.json": "f1479c1a2ca446d1ea87dc8aa6214eca8a8806fad27766c194c6e67788227d7b",
+  "boards/pocket-c3/pocket_c3.cc": "51cd51e245136d9faeab9f46be3fa56b67e5e6e80c387807e37d6df5c2e376a0",
+  "LICENSES/XiaoZhi-MIT.txt": "0a5a839033bfe18fe75d32b50d9d028912cf876f69ef59c2791aeb2971335d05",
+  "LICENSES/Sounds-Implementation-MIT.txt": "4a5c266ea337ee27aff12ac403acd801ccec24d32643a2f9b2a1b26bacb71bd7"
+}

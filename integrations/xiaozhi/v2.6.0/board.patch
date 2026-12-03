@@ -1,0 +1,49 @@
+--- a/main/CMakeLists.txt
++++ b/main/CMakeLists.txt
+@@ -91,7 +91,9 @@
+ 
+ # Select the board source directory from Kconfig
+ # Set default assets if the board uses partition table V2
+-if(CONFIG_BOARD_TYPE_BREAD_COMPACT_WIFI)
++if(CONFIG_BOARD_TYPE_POCKET_C3)
++    set(BOARD_DIR "pocket-c3")
++elseif(CONFIG_BOARD_TYPE_BREAD_COMPACT_WIFI)
+     set(BOARD_DIR "bread-compact-wifi")
+     set(BUILTIN_TEXT_FONT font_noto_sans_basic_14_1)
+     set(BUILTIN_ICON_FONT font_material_symbols_14_1)
+--- a/main/Kconfig.projbuild
++++ b/main/Kconfig.projbuild
+@@ -136,6 +136,9 @@
+         Select the physical board hardware implementation.
+         The OTA board type and firmware variant name are configured separately.
+ 
++    config BOARD_TYPE_POCKET_C3
++        bool "Pocket C3 canonical board"
++        depends on IDF_TARGET_ESP32C3
+     config BOARD_TYPE_ATK_DNESP32S3
+         bool "Alientek ATK-DNESP32S3 Development Board (正点原子)"
+         depends on IDF_TARGET_ESP32S3
+--- a/main/display/oled_display.h
++++ b/main/display/oled_display.h
+@@ -31,6 +31,7 @@
+     OledDisplay(esp_lcd_panel_io_handle_t panel_io, esp_lcd_panel_handle_t panel, int width,
+                 int height, bool mirror_x, bool mirror_y);
+     ~OledDisplay();
++    bool IsInitialized() const { return display_ != nullptr; }
+ 
+     virtual void SetupUI() override;
+     virtual void SetChatMessage(const char* role, const char* content) override;
+--- a/main/display/oled_display.cc
++++ b/main/display/oled_display.cc
+@@ -48,7 +48,10 @@
+ #if CONFIG_SOC_CPU_CORES_NUM > 1
+     port_cfg.task_affinity = 1;
+ #endif
+-    lvgl_port_init(&port_cfg);
++    if (lvgl_port_init(&port_cfg) != ESP_OK) {
++        ESP_LOGE(TAG, "LVGL initialization failed");
++        return;
++    }
+ 
+     ESP_LOGI(TAG, "Adding OLED display");
+     const lvgl_port_display_cfg_t display_cfg = {

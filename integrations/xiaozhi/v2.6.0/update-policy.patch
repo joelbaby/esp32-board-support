@@ -1,0 +1,27 @@
+--- a/main/Kconfig.projbuild
++++ b/main/Kconfig.projbuild
+@@ -1246,3 +1246,9 @@
+ endmenu
+ 
+ endmenu
++
++config XIAOZHI_DISABLE_AUTOMATIC_FIRMWARE_UPDATE
++    bool "Disable automatic firmware installation"
++    default n
++    help
++        Keep discovery, configuration, activation and explicit manual updates.
+--- a/main/application.cc
++++ b/main/application.cc
+@@ -530,9 +530,12 @@
+         retry_delay = 10;  // Reset retry delay
+ 
+         if (ota_->HasNewVersion()) {
++#ifndef CONFIG_XIAOZHI_DISABLE_AUTOMATIC_FIRMWARE_UPDATE
+             if (UpgradeFirmware(ota_->GetFirmwareUrl(), ota_->GetFirmwareVersion())) {
+                 return;  // This line will never be reached after reboot
+             }
++
++#endif
+             // If upgrade failed, continue to normal operation
+         }
+ 

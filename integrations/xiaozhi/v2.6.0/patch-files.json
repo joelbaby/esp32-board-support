@@ -1,0 +1,25 @@
+{
+  "board": {
+    "main/CMakeLists.txt": {
+      "4c1533f4faec3ddcfd23048bbab42a0f555112176b41e7c218f0c836e4b0cd0b": "b3c1c3a28d7a684211790ef2d2411fffa1228c4b9d0f7aae5dc87a0ba09e4769"
+    },
+    "main/Kconfig.projbuild": {
+      "a38d8a468e7fef95f8a15c87f58051f588216c35955bec086a02395dd5cad1a3": "c97b5c18f11027c9d683d0b7baaee5f2ae005ca4b4f3ff9b6dddc74d00033a8f"
+    },
+    "main/display/oled_display.h": {
+      "f8791cc1a95349c49a59dc65c3ec14d8679a155585d468c980ff276c954c0027": "127464cece799d812a9b1c1c8a07de5b797a7f3b0d8d295fe20aa4c4f9061c47"
+    },
+    "main/display/oled_display.cc": {
+      "2cbcfdf7ff6f43645da65b0184121f358a38a2faf4277654854bd0d313e8b619": "39991aaa16155625fbb87fce0ac72b2d5e4489e6191d7ec1fdd37fb05e409bbb"
+    }
+  },
+  "update-policy": {
+    "main/Kconfig.projbuild": {
+      "a38d8a468e7fef95f8a15c87f58051f588216c35955bec086a02395dd5cad1a3": "e8ef6bca33ecdf37e298608f59c47d1697ad0f72271fe734130878435a44c837",
+      "c97b5c18f11027c9d683d0b7baaee5f2ae005ca4b4f3ff9b6dddc74d00033a8f": "e1bec5142381fa0709e398ebfa15759664d991de7921e71988e6880bcac685f2"
+    },
+    "main/application.cc": {
+      "0003c6b7f76c0edfbbda7280704c558249bb371174635fc4cd31bbb8d9f89380": "8fc2a47a3711deb25b784bad18848cc1ba7339d4e91a2ee828d94bd4b97f242c"
+    }
+  }
+}

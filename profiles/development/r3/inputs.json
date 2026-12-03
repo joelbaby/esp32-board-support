@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "development-only-draft",
+  "builder": {
+    "url": "https://github.com/joelbaby/esp32-firmware-builder.git",
+    "revision": "0098ddb76f340994fd0840f8770fb626c8496d79",
+    "fingerprint": "eeab44eeaea1fccfa28d097692ee27c8275b815fc78c8c14c8a24910965d3533"
+  },
+  "board_source": "ef48675905cecd0264e68b89d767b406b897b073",
+  "faces_runtime_source": "ff01f771f3706f8cb92fb017e1532e8ffc9e5f1e",
+  "profiles": {
+    "native-s3-faces": "f56df092aaf9f6320c883f6c3a60d18bc55172faf4ae55c76a4b98c0bc8c6007",
+    "native-c3": "ae97c13823dc067b93eb2277cc8e853a4a39e59fe6ac464af570e75fa44b3ce0",
+    "native-c3-faces": "20679e192e2af930fd25cda8c79401caff0ce80efc072ca0ea92347281fcf382",
+    "native-s3": "50fd13b3e6100bb876e02f17e0911468c69e06a549d3fcd6e8e9261e1d70aaf9"
+  },
+  "component_locks": {
+    "native-c3-faces.components.lock": "0b9fdcb321e73bd138063c93e915879ebd34f94005d3b40fb03a820758906ed6",
+    "native-c3.components.lock": "e76cbb41be47761fc7db48c302978c044e55b3d29bebba1563ee9c8fe2ad249d"
+  },
+  "qualification": {
+    "native-c3": "new C3 base software build; metadata-only receipt supplement",
+    "native-c3-faces": "new C3 Faces software build; metadata-only receipt supplement",
+    "native-s3": "exact Phase4 software input reuse",
+    "native-s3-faces": "exact Phase4 software input reuse"
+  },
+  "physical_acceptance": "pending",
+  "distribution": "source development only; no tag/archive/binary promotion"
+}
